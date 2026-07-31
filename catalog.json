@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "title": "The Boiled One",
+    "year": 2024,
+    "overview": "A mysterious humanoid entity known for its disturbing appearance and unsettling presence.",
+    "posterPath": "pics/boiled_one.png"
+  },
+  {
+    "id": 2,
+    "title": "Candle Cove",
+    "year": 2009,
+    "overview": "A fictional lost children's television show that creates a feeling of nostalgia mixed with dread.",
+    "posterPath": "pics/candle_cove.png"
+  },
+  {
+    "id": 3,
+    "title": "Squidward Suicide",
+    "year": 2010,
+    "overview": "A famous creepypasta based around a disturbing version of the SpongeBob character Squidward.",
+    "posterPath": "pics/squidward.png"
+  },
+  {
+    "id": 4,
+    "title": "Laughing Jack",
+    "year": 2011,
+    "overview": "A sinister imaginary friend turned killer from creepypasta stories.",
+    "posterPath": "pics/laughing_jack.png"
+  },
+  {
+    "id": 5,
+    "title": "SCP-173",
+    "year": 2007,
+    "overview": "A famous SCP entity known for its statue-like appearance and deadly movement when unseen.",
+    "posterPath": "pics/scp173.png"
+  },
+  {
+    "id": 6,
+    "title": "Momo",
+    "year": 2018,
+    "overview": "An internet horror icon known for its unnatural face and unsettling appearance.",
+    "posterPath": "pics/momo.png"
+  },
+  {
+    "id": 7,
+    "title": "Bridge Worm",
+    "year": 2020,
+    "overview": "A strange creature associated with abandoned places and urban legends.",
+    "posterPath": "pics/bridge_worm.png"
+  },
+  {
+    "id": 8,
+    "title": "Eyeless Jack",
+    "year": 2012,
+    "overview": "A masked creepypasta character recognized by his empty eye sockets and dark appearance.",
+    "posterPath": "pics/eyeless_jack.png"
+  },
+  {
+    "id": 9,
+    "title": "Fantastic",
+    "year": 2020,
+    "overview": "A mysterious fictional horror character with an unusual and unsettling design.",
+    "posterPath": "pics/fantastic.png"
+  },
+  {
+    "id": 10,
+    "title": "Siren Head",
+    "year": 2018,
+    "overview": "A giant creature created by Trevor Henderson known for its siren-like head and terrifying sounds.",
+    "posterPath": "pics/siren.png"
+  },
+  {
+    "id": 11,
+    "title": "Slender Man",
+    "year": 2009,
+    "overview": "A tall faceless supernatural figure from internet horror mythology.",
+    "posterPath": "pics/slender.png"
+  },
+  {
+    "id": 12,
+    "title": "Jeff the Killer",
+    "year": 2011,
+    "overview": "A creepypasta killer famous for his pale face and disturbing smile.",
+    "posterPath": "pics/jeff.png"
+  },
+  {
+    "id": 13,
+    "title": "Goatman",
+    "year": 1957,
+    "overview": "A cryptid legend involving a mysterious half-human, half-goat creature.",
+    "posterPath": "pics/goatman.png"
+  },
+  {
+    "id": 14,
+    "title": "The Rake",
+    "year": 2005,
+    "overview": "A humanoid creature from internet folklore known for stalking victims at night.",
+    "posterPath": "pics/rake.png"
+  },
+  {
+    "id": 15,
+    "title": "SCP-096",
+    "year": 2008,
+    "overview": "An SCP creature that becomes extremely violent when someone sees its face.",
+    "posterPath": "pics/scp096.png"
+  },
+  {
+    "id": 16,
+    "title": "Smile Dog",
+    "year": 2008,
+    "overview": "A cursed image creepypasta featuring a disturbing smiling dog.",
+    "posterPath": "pics/smile_dog.png"
+  },
+  {
+    "id": 17,
+    "title": "Sonic.exe",
+    "year": 2011,
+    "overview": "A horror version of Sonic known from creepypasta stories.",
+    "posterPath": "pics/sonicexe.png"
+  },
+  {
+    "id": 18,
+    "title": "Long Horse",
+    "year": 2019,
+    "overview": "A strange creature with a long skeletal body",
+    "posterPath": "pics/long_horse.png"
+  },
+  {
+    "id": 19,
+    "title": "SCP-1471",
+    "year": 2014,
+    "overview": "An SCP entity appearing through mysterious images and digital messages.",
+    "posterPath": "pics/scp1471.png"
+  },
+  {
+    "id": 20,
+    "title": "Gabriel",
+    "year": 2022,
+    "overview": "A mysterious angelic horror figure associated with unsettling supernatural imagery.",
+    "posterPath": "pics/gabriel.png"
+  }
+]
